@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        
+.form-container {
+    left: 30%;
+    position: relative;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+.form-section
+{
+    left: 0;
+    position: relative;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    height: 620px;
+}
+
+.close-icon {
+    position: relative;
+    float: right;
+    top: -30px;
+    right: -30px;
+    padding: 3px 12px;
+    cursor: pointer;
+    font-size: 30px;
+    color: #000;
+    border-radius: 0 10px 0 3px;
+    transition: color 0.3s ease;
+}
+
+.close-icon:hover {
+    color: #fff;
+    background: red;
+}
+h2
+{
+    margin-top: -10px;
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+.form-group {
+    margin-bottom: 25px;
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+select
+{
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;   
+}
+input:hover
+{
+    border-color: #130f40;
+}
+
+button{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #1976D2;
+}
+.btn{
+    background-color: #4CAF50;
+    color: white;
+    height: 40px;
+    width: 140px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #1976D2;
+}
+
+.hidden {
+    display: none;
+}
+
+        .certificate-section
+        {
+            width: 800px;
+        height: 600px;
+        background: #1976D2;
+
+        }
+        .certificate {
+    /* padding: 40px; */
+    border-radius: 10px;
+    /* text-align: center; */
+    position: relative;
+    width: 100%;height: 100%;
+    background: url(certifi.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.certificate-header h1 {
+    text-align: center;
+    padding-top: 100px;
+    margin-left: 100px;
+    color: #193C5E;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: 'Beatrix Antiqua', sans-serif;
+}
+.certificate-body {
+    margin: 30px 0;
+}
+
+.certificate-body h5 {
+    font-size: 22px;
+    margin: 20px 0;
+    margin-left: 90px;
+    color: #333;
+    text-align: center;
+}
+
+.certificate-body p
+{
+    /* padding: 50px 100px; */
+    margin-top: 30px;
+    padding: 0 100px;
+    font-size: 20px;
+    line-height: 2.3;
+    word-spacing: 5px;
+    font-family: 'Poppins',sans-serif;
+}
+.certificate-body p b
+{
+    border-bottom: 3px solid #000;
+    /* font-family: 'Great Vibes',sans-serif; */
+}
+
+/* .certificate-footer {
+    /* margin-top: 100px; */
+
+
+.organizersignature-section {
+    display: inline-block;
+    /* margin-left: -100px; */
+    margin-left: 200px;
+}
+
+.organizersignature-section img {
+    width: 150px;
+    height: 50px;
+    margin-bottom: 5px;
+}
+
+.organizersignature-section p {
+    font-size: 18px;
+    color: #333;
+    margin-top: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.principalsignature-section {
+    display: inline-block;
+    margin-left: 200px;
+}
+
+.principalsignature-section img {
+    width: 150px;
+    height: 50px;
+    margin-bottom: 5px;
+}
+
+.principalsignature-section p {
+    font-size: 18px;
+    color: #333;
+    margin-top: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.download-btn {
+    background-color: #4CAF50;
+    margin-top: 5px;
+}
+
+.download-btn:hover {
+    background-color: #1976D2;
+}
+button
+{
+    border-radius: 10px;
+}
+button:hover
+{
+    background-color: #1976D2;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    .certificate {
+        padding: 20px;
+    }
+    
+    .certificate-header h1 {
+        font-size: 28px;
+    }
+    
+    .certificate-body h2 {
+        font-size: 24px;
+    }
+    
+    .certificate-body h3 {
+        font-size: 20px;
+    }
+} 
+
+    </style>
+</head>
+<body>
+    <section id="certificategeneration" class="section" style="padding: 50px 50px;">
+        <div class="container">
+            <div class="form-section" style="background: #fff;">
+            <span class="close-icon" id="closeIcon3">×</span>
+                <h2 style="font-size: 20px;">Certificate Generator</h2>
+                <form id="certificateForm">
+                    <div class="form-group">
+                        <label for="selectEvent">Select Event</label>
+                        <select id="selectEvent" name="selectEvent" required>
+                            <option value="">Choose an event</option>
+                            <option value="State Level Symposium">State Level Symposium</option>
+                            <option value="conference">Conference</option>
+                            <option value="workshop">Workshop</option>
+                            <option value="seminar">Seminar</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="participantName">Participant Name</label>
+                        <input type="text" id="participantName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="certificateType">Certificate Type</label>
+                        <select id="certificateType" name="certificateType" required>
+                            <option value="">Choose an Type</option>
+                            <option value="Participated">Participated</option>
+                            <option value="Completed">Completed</option>
+                            <option value="Achievement">Achievement</option>
+                            <option value="Won 1st Prize">Won 1st Prize</option>
+                            <option value="Won 2nd Prize">Won 2nd Prize</option>
+                            <option value="Won 3rd Prize">Won 3rd Prize</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="issueDate">Issue Date</label>
+                        <input type="date" id="issueDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="organizersignature">Organizer Signature</label>
+                        <input type="file" id="organizersignature" accept="image/*" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="principalsignature">Principal Signature</label>
+                        <input type="file" id="principalsignature" accept="image/*" required>
+                    </div>
+                    <button type="submit">Generate Certificate</button>
+                    <!-- <input type="submit">Generate Certificate</input> -->
+                </form>
+            </div>
+    
+            <div class="certificate-section" style="margin-right: -200px;margin-left: 50px;">
+                <div id="certificate" class="certificate">
+                    <div class="certificate-header">
+                        <h1>Certificate of Achievement</h1>
+                    </div>
+                    <div class="certificate-body" >
+                        <h5>This certificate is proudly presented to</h5>
+                        <p>&nbsp;&nbsp;Mr. / Mrs./ <b id="certificateName" class="stu-name">[Student name]</b>&nbsp;of&nbsp;<b id="stuclgname">[student clg name]</b> has <b id="certificateTypeText">[Certificate Type]</b> in a <b id="certificateEvent">[event type]</b> organized by <b id="deptname">[dept name]</b><b id="clgname">[clg name]</b> on <span id="certificateDate">[Date]</span> .</p>
+                        <!-- <h2 id="certificateName">[Recipient Name]</h2>
+                        <p>has successfully completed</p>
+                        <h3 id="certificateTypeText">[Certificate Type]</h3>
+                        <p>on this day</p>
+                        <p id="certificateDate">[Issue Date]</p> -->
+                    </div>
+                    <div class="certificate-footer">
+                        <div class="organizersignature-section">
+                            <img id="organizersignatureImage" src="" alt="Signature">
+                            <p>Head of Event</p>
+                        </div>
+                        <div class="principalsignature-section">
+                            <img id="principalsignatureImage" src="" alt="Signature">
+                            <p>Principal</p>
+                        </div>
+                    </div>
+                </div>
+                <button id="downloadBtn" class="download-btn">Download Certificate</button>
+            </div> 
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('certificateForm');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const organizersignatureInput = document.getElementById('organizersignature');
+    const principalsignatureInput = document.getElementById('principalsignature');
+    const organizersignatureImage = document.getElementById('organizersignatureImage');
+    const principalsignatureImage = document.getElementById('principalsignatureImage');
+
+    // Handle signature image preview
+    organizersignatureInput.addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                organizersignatureImage.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+    });
+
+    principalsignatureInput.addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                principalsignatureImage.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+    });
+
+    // Handle form submission
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        generateCertificate();
+    });
+
+    // Handle download button click
+    downloadBtn.addEventListener('click', function() {
+        downloadCertificate();
+    });
+
+    function generateCertificate() {
+        // Get form values
+        const selectEvent = document.getElementById('selectEvent').value;
+        const participantName = document.getElementById('participantName').value;
+        const certificateType = document.getElementById('certificateType').value;
+        const issueDate = document.getElementById('issueDate').value;
+
+        // Update certificate content
+        document.getElementById('certificateEvent').textContent = selectEvent;
+        document.getElementById('certificateName').textContent = participantName;
+        document.getElementById('certificateTypeText').textContent = certificateType;
+        document.getElementById('certificateDate').textContent = formatDate(issueDate);
+
+        // Show download button
+        downloadBtn.style.display = 'block';
+    }
+
+    function formatDate(dateString) {
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        return new Date(dateString).toLocaleDateString('en-US', options);
+    }
+
+    function downloadCertificate() {
+        const element = document.getElementById('certificate');
+        const opt = {
+            margin: 1,
+            filename: 'certificate.pdf',
+            image: { type: 'jpeg', quality: 0.98 },
+            html2canvas: { scale: 2 },
+            jsPDF: { unit: 'in', format: 'a4', orientation: 'landscape' }
+        };
+
+        // Generate PDF
+        html2pdf().set(opt).from(element).save();
+    }
+});  
+
+    </script>
+</body>
+</html>

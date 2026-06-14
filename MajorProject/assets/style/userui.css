@@ -1,0 +1,583 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300&display=swap');
+
+* {
+    /* font-family: 'Roboto',sans-serif; */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    position: fixed;
+    width: 280px;
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 0;
+}
+
+.logo {
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.nav-links {
+    list-style: none;
+    padding: -10px 0;
+    margin-top: 20px;
+    margin-left: 15px;
+    width: 85%;
+    border-radius: 10px;
+    display: flex;
+    flex-flow: column;
+    /* align-items: center; */
+}
+
+.nav-links li {
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+    padding-left: 40px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.nav-links li a
+{
+    color: #fff;
+    margin-top: 10px;
+}
+.nav-links li a i
+{
+    padding-right: 7px;
+}
+
+.nav-links li:hover {
+    background-color: #34495e;
+    border-radius: 10px;
+}
+
+.nav-links li.active {
+    background-color: #34495e;
+    border-radius: 10px;
+}
+
+/* Content Styles */
+.content {
+    flex: 1;
+    padding: 30px;
+    margin-left: 280px;
+    position: relative; /* Ensure positioning context for the pseudo-element */
+}
+
+.content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url(banner.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    filter: blur(2px); /* Apply blur effect */
+    z-index: 1; /* Set behind the content */
+}
+
+.content > * {
+    position: relative; /* Ensure content is above the blurred background */
+    z-index: 2; /* Set above the pseudo-element */
+}
+
+
+.section {
+    display: none;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.section.active {
+    display: block;
+}
+/* #home
+{
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: column;
+    padding: 50px 30px;
+    margin-top: 90px;
+} */
+#home h1
+{
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-family: 'Poppins',sans-serif;
+    padding-top: 160px;
+    margin-left: 230px;
+    color: #fff;
+    font-weight: bold;
+}
+#home p
+{
+    width: 85%;
+    font-family: 'Robot0',sans-serif;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    margin-left: 100px;
+    font-size: 18px;
+    color: #fff;
+}
+#home button
+{
+    margin-left: 450px;
+}
+.logoutsection {
+    padding: 20px 0;
+    border-top: 1px solid #34495e;
+    margin-left: 30px;
+}
+
+.logout-btn {
+    width: 85%;
+    padding: 12px 10px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+    font-weight: 500;
+    font-size: 15px;
+    margin-top: 33px;
+}
+
+.logout-btn i {
+    margin-right: 8px;
+    color: #FFF;
+    font-size: 18px;
+}
+
+.logout-btn:hover {
+    background-color: #c0392b;
+}
+
+
+
+
+/* Form Styles */
+
+.form-container {
+    left: 30%;
+    position: relative;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.close-icon {
+    position: relative;
+    float: right;
+    top: -30px;
+    right: -30px;
+    padding: 3px 8px;
+    cursor: pointer;
+    font-size: 30px;
+    color: #000;
+    background: red;
+    border-radius: 0 10px 0 3px;
+    transition: color 0.3s ease;
+}
+
+.close-icon:hover {
+    color: #fff;
+}
+h2
+{
+    margin-top: -10px;
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+.form-group {
+    margin-bottom: 25px;
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+select
+{
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;   
+}
+input:hover
+{
+    border-color: #4CAF50;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.hidden {
+    display: none;
+}
+/* Add animation for form elements */
+.form-group {
+    animation: fadeInUp 0.5s ease forwards;
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.form-group:nth-child(1) { animation-delay: 0.1s; }
+.form-group:nth-child(2) { animation-delay: 0.2s; }
+.form-group:nth-child(3) { animation-delay: 0.3s; }
+.form-group:nth-child(4) { animation-delay: 0.4s; }
+.form-group:nth-child(5) { animation-delay: 0.5s; }
+.form-group:nth-child(6) { animation-delay: 0.6s; }
+.form-group:nth-child(7) { animation-delay: 0.7s; }
+
+/* Form header styling */
+#create-event-page header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#create-event-page header h1 {
+    font-size: 28px;
+    color: #2c3e50;
+    font-weight: 700;
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block;
+}
+
+#create-event-page header h1::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    border-radius: 3px;
+}
+
+/* Page Transitions */
+.page-content {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.4s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Card Styles */
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* Certificate Form Styles */
+.certificate-form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#generate-certificate-page .content {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#generate-certificate-page .card {
+    padding: 0;
+    box-shadow: none;
+}
+
+#generate-certificate-page header {
+    margin-bottom: 20px;
+}
+
+#generate-certificate-page header h1 {
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+}
+
+/* Certificate Preview Styles */
+.certificate-container {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 15px;
+    transform: scale(0.95);
+    transform-origin: top center;
+}
+
+.certificate {
+    width: 600px; /* Even smaller width */
+    height: 400px; /* Even smaller height */
+    background: #fff;
+    padding: 30px;
+    border: 8px solid #2c3e50;
+    position: relative;
+    margin: 0 auto 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    background-image: 
+        radial-gradient(circle at 50% 50%, rgba(200, 200, 200, 0.1) 0%, transparent 100%),
+        repeating-linear-gradient(45deg, rgba(200, 200, 200, 0.1) 0, rgba(200, 200, 200, 0.1) 1px, transparent 1px, transparent 3px);
+}
+
+.certificate::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 1px solid #2c3e50;
+    margin: 10px;
+    pointer-events: none;
+}
+
+.certificate-header h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0 0 20px 0;
+    padding: 0;
+    line-height: 1.2;
+    font-family: 'Trajan Pro', 'Times New Roman', serif;
+}
+
+.certificate-content {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+.certificate-text {
+    font-size: 16px;
+    color: #34495e;
+    margin: 8px 0;
+    font-family: 'Times New Roman', serif;
+    line-height: 1.4;
+}
+
+.participant-name {
+    font-size: 32px;
+    color: #2c3e50;
+    margin: 15px 0;
+    font-family: 'Pinyon Script', 'Brush Script MT', cursive;
+    line-height: 1.2;
+    text-transform: capitalize;
+}
+
+.event-name {
+    font-size: 20px;
+    color: #3498db;
+    margin: 15px 0;
+    font-weight: 600;
+    font-family: 'Times New Roman', serif;
+    line-height: 1.4;
+}
+
+.certificate-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 30px;
+    padding: 0 40px;
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    right: 0;
+}
+
+.signature {
+    text-align: center;
+    min-width: 200px;
+    position: relative;
+}
+
+.signature-line {
+    width: 100%;
+    height: 1px;
+    background: #2c3e50;
+    margin: 8px 0;
+}
+
+.signature p {
+    font-size: 18px;
+    color: #2c3e50;
+    font-family: 'Times New Roman', serif;
+    margin-top: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.signature p::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 2px;
+    background: #3498db;
+    border-radius: 2px;
+}
+
+.certificate-seal {
+    position: relative;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.certificate-seal i {
+    font-size: 45px;
+    color: #e74c3c;
+    opacity: 0.9;
+}
+
+.certificate-date {
+    font-size: 14px;
+    color: #34495e;
+    margin-top: 15px;
+    font-family: 'Times New Roman', serif;
+}
+
+/* Certificate Actions */
+.certificate-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.certificate-actions .btn {
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.certificate-actions .btn i {
+    font-size: 16px;
+}
+
+/* Certificate Preview Page Header */
+#certificate-preview-page header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#certificate-preview-page header h1 {
+    color: #2c3e50;
+    font-size: 32px;
+    font-weight: 600;
+    position: relative;
+    display: inline-block;
+}
+
+#certificate-preview-page header h1::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 3px;
+    background: #3498db;
+    border-radius: 2px;
+}
+
+
+
+
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
